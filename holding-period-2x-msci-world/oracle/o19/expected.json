@@ -1,0 +1,28 @@
+{
+  "description": "Lauf rate_indexed auf den Eingaben von O14: Die Rate steigt mit den Preisen.",
+  "formulas": {
+    "main_savings_2x_cash_01.q_200101": "1.02*(1.02**12 - 1.01**12)/(1.01**12 - 1)",
+    "main_savings_2x_cash_25.worst_ratio": "1.02*(1.02**300 - 1.01**300)/(1.01**300 - 1)",
+    "main_savings_2x_deposit_01.q_200101": "1.02*(1.02**12 - 1.01**12)/(1.01**12 - 1)",
+    "main_savings_2x_deposit_05.worst_ratio": "1.02*(1.02**60 - 1.01**60)/(1.01**60 - 1)",
+    "main_savings_2x_deposit_15.worst_ratio": "1.02*(1.02**180 - 1.01**180)/(1.01**180 - 1)",
+    "main_savings_2x_deposit_25.worst_ratio": "1.02*(1.02**300 - 1.01**300)/(1.01**300 - 1)",
+    "main_savings_2x_inflation_01.q_200101": "102*(1.02**12 - 1.01**12)/(12*1.01**12)",
+    "main_savings_2x_inflation_25.worst_ratio": "102*(1.02**300 - 1.01**300)/(300*1.01**300)",
+    "main_savings_2x_unlevered_01.q_200101": "102*(1.02**12 - 1.01**12)/(12*1.01**12)",
+    "main_savings_2x_unlevered_05.worst_ratio": "102*(1.02**60 - 1.01**60)/(60*1.01**60)",
+    "main_savings_2x_unlevered_25.worst_ratio": "102*(1.02**300 - 1.01**300)/(300*1.01**300)"
+  },
+  "metrics": {
+    "main_savings_2x_deposit_01.misses": 0,
+    "main_savings_2x_deposit_01.starts": 348,
+    "main_savings_2x_deposit_01.worst_start": 200101,
+    "main_savings_2x_unlevered_01.misses": 0,
+    "main_savings_2x_unlevered_01.worst_start": 200101,
+    "savings_years_cash_2x": 1,
+    "savings_years_deposit_2x": 1,
+    "savings_years_inflation_2x": 1,
+    "savings_years_unlevered_2x": 1
+  },
+  "tolerance_abs": 1e-9
+}

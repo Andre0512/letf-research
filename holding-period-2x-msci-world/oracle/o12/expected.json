@@ -1,0 +1,19 @@
+{
+  "description": "Nur i_cash 3,6 %. Zinstage nach 30/360 bis zum Vortag 2010-06-30, danach Kalendertage.",
+  "formulas": {
+    "main_lump_2x_cash_01.q_200906": "1/(1.0001**357 * 1.0003)",
+    "main_lump_2x_cash_01.q_201002": "1/(1.0001**362 * 1.0003)",
+    "main_lump_2x_cash_01.q_201006": "1.0001**(-365)"
+  },
+  "metrics": {
+    "lump_years_cash_1x": 26,
+    "lump_years_cash_2x": 26,
+    "lump_years_deposit_1x": 1,
+    "lump_years_deposit_2x": 1,
+    "lump_years_inflation_1x": 1,
+    "lump_years_inflation_2x": 1,
+    "lump_years_unlevered_2x": 1,
+    "main_lump_2x_deposit_01.q_200906": 1.0
+  },
+  "tolerance_abs": 1e-9
+}

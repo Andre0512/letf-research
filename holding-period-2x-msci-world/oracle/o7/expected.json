@@ -1,0 +1,28 @@
+{
+  "description": "Am 1. +0,5 %, am 15. Juni gerader Jahre Einbruch, ungerader Jahre Anstieg. 2x verfehlt den Einsatz genau bei 1, 3, 5 und 7 Jahren.",
+  "formulas": {
+    "main_lump_2x_deposit_01.worst_ratio": "1.01**(-78)",
+    "main_lump_2x_deposit_02.worst_ratio": "1.01**24",
+    "main_lump_2x_deposit_05.worst_ratio": "1.01**(-30)",
+    "main_lump_2x_deposit_07.worst_ratio": "1.01**(-6)",
+    "main_lump_2x_deposit_08.worst_ratio": "1.01**96",
+    "main_lump_2x_deposit_15.worst_ratio": "1.01**90",
+    "main_lump_2x_deposit_25.worst_ratio": "1.01**210"
+  },
+  "metrics": {
+    "lump_years_cash_1x": 2,
+    "lump_years_cash_2x": 8,
+    "lump_years_deposit_1x": 2,
+    "lump_years_deposit_2x": 8,
+    "lump_years_inflation_1x": 2,
+    "lump_years_inflation_2x": 8,
+    "lump_years_unlevered_2x": 26,
+    "main_lump_2x_deposit_01.misses": 175,
+    "main_lump_2x_deposit_02.misses": 0,
+    "main_lump_2x_deposit_04.misses": 0,
+    "main_lump_2x_deposit_06.misses": 0,
+    "main_lump_2x_deposit_08.misses": 0,
+    "main_lump_2x_deposit_09.misses": 0
+  },
+  "tolerance_abs": 1e-9
+}

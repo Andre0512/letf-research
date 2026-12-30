@@ -1,0 +1,25 @@
+{
+  "description": "Lauf tax auf den Renditen von O16, i_cash nur am 2001-12-20 gleich 36.",
+  "formulas": {
+    "main_savings_2x_cash_01.q_200101": "(0.815375*(100.5*1.01**12 - 101) + 0.184625*12)/(11*1.073625 + 1)",
+    "main_savings_2x_cash_01.q_200102": "(0.815375*101*(1.01**12 - 1) + 0.184625*12)/(10*1.073625 + 2)",
+    "main_savings_2x_cash_01.q_200103": "(0.815375*101*(1.01**12 - 1) + 0.184625*12)/(9*1.073625 + 3)",
+    "main_savings_2x_cash_01.q_200104": "(0.815375*101*(1.01**12 - 1) + 0.184625*12)/(8*1.073625 + 4)",
+    "main_savings_2x_cash_02.worst_ratio": "(0.815375*(100.5*1.01**24 - 101) + 0.184625*24)/(11*1.073625 + 13)",
+    "main_savings_2x_inflation_01.q_200101": "(0.815375*(100.5*1.01**12 - 101) + 0.184625*12)/12",
+    "main_savings_2x_inflation_01.q_200102": "(0.815375*101*(1.01**12 - 1) + 0.184625*12)/12",
+    "main_savings_2x_inflation_05.worst_ratio": "(0.815375*(100.5*1.01**60 - 101) + 0.184625*60)/60"
+  },
+  "metrics": {
+    "main_savings_2x_cash_01.misses": 3,
+    "main_savings_2x_cash_01.starts": 348,
+    "main_savings_2x_cash_01.worst_start": 200101,
+    "main_savings_2x_cash_02.misses": 0,
+    "main_savings_2x_cash_02.worst_start": 200101,
+    "main_savings_2x_inflation_01.misses": 0,
+    "main_savings_2x_inflation_01.worst_start": 200101,
+    "savings_years_cash_2x": 2,
+    "savings_years_inflation_2x": 1
+  },
+  "tolerance_abs": 1e-9
+}

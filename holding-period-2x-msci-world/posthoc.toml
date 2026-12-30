@@ -1,0 +1,1171 @@
+version = 1
+
+[[history]]
+version = 1
+date = "2026-12-29"
+reason = "Läufe, die bei der Gegenprüfung nach Kenntnis des Hauptergebnisses verlangt wurden"
+
+[metric.x_first_day_savings_deposit]
+run = "x_first_day"
+description = "Dauer in Jahren, savings, deposit, Lauf x_first_day; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_first_day_savings_inflation]
+run = "x_first_day"
+description = "Dauer in Jahren, savings, inflation, Lauf x_first_day; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_first_day_savings_cash]
+run = "x_first_day"
+description = "Dauer in Jahren, savings, cash, Lauf x_first_day; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_first_day_savings_unlevered]
+run = "x_first_day"
+description = "Dauer in Jahren, savings, unlevered, Lauf x_first_day; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_first_day_lump_deposit]
+run = "x_first_day"
+description = "Dauer in Jahren, lump, deposit, Lauf x_first_day; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_first_day_lump_inflation]
+run = "x_first_day"
+description = "Dauer in Jahren, lump, inflation, Lauf x_first_day; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_first_day_lump_cash]
+run = "x_first_day"
+description = "Dauer in Jahren, lump, cash, Lauf x_first_day; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_first_day_lump_unlevered]
+run = "x_first_day"
+description = "Dauer in Jahren, lump, unlevered, Lauf x_first_day; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_mid_month_savings_deposit]
+run = "x_mid_month"
+description = "Dauer in Jahren, savings, deposit, Lauf x_mid_month; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_mid_month_savings_inflation]
+run = "x_mid_month"
+description = "Dauer in Jahren, savings, inflation, Lauf x_mid_month; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_mid_month_savings_cash]
+run = "x_mid_month"
+description = "Dauer in Jahren, savings, cash, Lauf x_mid_month; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_mid_month_savings_unlevered]
+run = "x_mid_month"
+description = "Dauer in Jahren, savings, unlevered, Lauf x_mid_month; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_mid_month_lump_deposit]
+run = "x_mid_month"
+description = "Dauer in Jahren, lump, deposit, Lauf x_mid_month; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_mid_month_lump_inflation]
+run = "x_mid_month"
+description = "Dauer in Jahren, lump, inflation, Lauf x_mid_month; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_mid_month_lump_cash]
+run = "x_mid_month"
+description = "Dauer in Jahren, lump, cash, Lauf x_mid_month; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_mid_month_lump_unlevered]
+run = "x_mid_month"
+description = "Dauer in Jahren, lump, unlevered, Lauf x_mid_month; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_usd_cost_low_savings_deposit]
+run = "x_usd_cost_low"
+description = "Dauer in Jahren, savings, deposit, Lauf x_usd_cost_low; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_usd_cost_low_savings_inflation]
+run = "x_usd_cost_low"
+description = "Dauer in Jahren, savings, inflation, Lauf x_usd_cost_low; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_usd_cost_low_savings_cash]
+run = "x_usd_cost_low"
+description = "Dauer in Jahren, savings, cash, Lauf x_usd_cost_low; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_usd_cost_low_savings_unlevered]
+run = "x_usd_cost_low"
+description = "Dauer in Jahren, savings, unlevered, Lauf x_usd_cost_low; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_usd_cost_low_lump_deposit]
+run = "x_usd_cost_low"
+description = "Dauer in Jahren, lump, deposit, Lauf x_usd_cost_low; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_usd_cost_low_lump_inflation]
+run = "x_usd_cost_low"
+description = "Dauer in Jahren, lump, inflation, Lauf x_usd_cost_low; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_usd_cost_low_lump_cash]
+run = "x_usd_cost_low"
+description = "Dauer in Jahren, lump, cash, Lauf x_usd_cost_low; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_usd_cost_low_lump_unlevered]
+run = "x_usd_cost_low"
+description = "Dauer in Jahren, lump, unlevered, Lauf x_usd_cost_low; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_spread_savings_deposit]
+run = "x_no_spread"
+description = "Dauer in Jahren, savings, deposit, Lauf x_no_spread; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_spread_savings_inflation]
+run = "x_no_spread"
+description = "Dauer in Jahren, savings, inflation, Lauf x_no_spread; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_spread_savings_cash]
+run = "x_no_spread"
+description = "Dauer in Jahren, savings, cash, Lauf x_no_spread; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_spread_savings_unlevered]
+run = "x_no_spread"
+description = "Dauer in Jahren, savings, unlevered, Lauf x_no_spread; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_spread_lump_deposit]
+run = "x_no_spread"
+description = "Dauer in Jahren, lump, deposit, Lauf x_no_spread; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_spread_lump_inflation]
+run = "x_no_spread"
+description = "Dauer in Jahren, lump, inflation, Lauf x_no_spread; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_spread_lump_cash]
+run = "x_no_spread"
+description = "Dauer in Jahren, lump, cash, Lauf x_no_spread; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_spread_lump_unlevered]
+run = "x_no_spread"
+description = "Dauer in Jahren, lump, unlevered, Lauf x_no_spread; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_cost_savings_deposit]
+run = "x_no_cost"
+description = "Dauer in Jahren, savings, deposit, Lauf x_no_cost; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_cost_savings_inflation]
+run = "x_no_cost"
+description = "Dauer in Jahren, savings, inflation, Lauf x_no_cost; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_cost_savings_cash]
+run = "x_no_cost"
+description = "Dauer in Jahren, savings, cash, Lauf x_no_cost; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_cost_savings_unlevered]
+run = "x_no_cost"
+description = "Dauer in Jahren, savings, unlevered, Lauf x_no_cost; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_cost_lump_deposit]
+run = "x_no_cost"
+description = "Dauer in Jahren, lump, deposit, Lauf x_no_cost; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_cost_lump_inflation]
+run = "x_no_cost"
+description = "Dauer in Jahren, lump, inflation, Lauf x_no_cost; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_cost_lump_cash]
+run = "x_no_cost"
+description = "Dauer in Jahren, lump, cash, Lauf x_no_cost; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_cost_lump_unlevered]
+run = "x_no_cost"
+description = "Dauer in Jahren, lump, unlevered, Lauf x_no_cost; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cost_low_savings_deposit]
+run = "x_cost_low"
+description = "Dauer in Jahren, savings, deposit, Lauf x_cost_low; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cost_low_savings_inflation]
+run = "x_cost_low"
+description = "Dauer in Jahren, savings, inflation, Lauf x_cost_low; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cost_low_savings_cash]
+run = "x_cost_low"
+description = "Dauer in Jahren, savings, cash, Lauf x_cost_low; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cost_low_savings_unlevered]
+run = "x_cost_low"
+description = "Dauer in Jahren, savings, unlevered, Lauf x_cost_low; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cost_low_lump_deposit]
+run = "x_cost_low"
+description = "Dauer in Jahren, lump, deposit, Lauf x_cost_low; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cost_low_lump_inflation]
+run = "x_cost_low"
+description = "Dauer in Jahren, lump, inflation, Lauf x_cost_low; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cost_low_lump_cash]
+run = "x_cost_low"
+description = "Dauer in Jahren, lump, cash, Lauf x_cost_low; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cost_low_lump_unlevered]
+run = "x_cost_low"
+description = "Dauer in Jahren, lump, unlevered, Lauf x_cost_low; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cost_high_savings_deposit]
+run = "x_cost_high"
+description = "Dauer in Jahren, savings, deposit, Lauf x_cost_high; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cost_high_savings_inflation]
+run = "x_cost_high"
+description = "Dauer in Jahren, savings, inflation, Lauf x_cost_high; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cost_high_savings_cash]
+run = "x_cost_high"
+description = "Dauer in Jahren, savings, cash, Lauf x_cost_high; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cost_high_savings_unlevered]
+run = "x_cost_high"
+description = "Dauer in Jahren, savings, unlevered, Lauf x_cost_high; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cost_high_lump_deposit]
+run = "x_cost_high"
+description = "Dauer in Jahren, lump, deposit, Lauf x_cost_high; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cost_high_lump_inflation]
+run = "x_cost_high"
+description = "Dauer in Jahren, lump, inflation, Lauf x_cost_high; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cost_high_lump_cash]
+run = "x_cost_high"
+description = "Dauer in Jahren, lump, cash, Lauf x_cost_high; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cost_high_lump_unlevered]
+run = "x_cost_high"
+description = "Dauer in Jahren, lump, unlevered, Lauf x_cost_high; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_eur_funding_savings_deposit]
+run = "x_eur_funding"
+description = "Dauer in Jahren, savings, deposit, Lauf x_eur_funding; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_eur_funding_savings_inflation]
+run = "x_eur_funding"
+description = "Dauer in Jahren, savings, inflation, Lauf x_eur_funding; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_eur_funding_savings_cash]
+run = "x_eur_funding"
+description = "Dauer in Jahren, savings, cash, Lauf x_eur_funding; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_eur_funding_savings_unlevered]
+run = "x_eur_funding"
+description = "Dauer in Jahren, savings, unlevered, Lauf x_eur_funding; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_eur_funding_lump_deposit]
+run = "x_eur_funding"
+description = "Dauer in Jahren, lump, deposit, Lauf x_eur_funding; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_eur_funding_lump_inflation]
+run = "x_eur_funding"
+description = "Dauer in Jahren, lump, inflation, Lauf x_eur_funding; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_eur_funding_lump_cash]
+run = "x_eur_funding"
+description = "Dauer in Jahren, lump, cash, Lauf x_eur_funding; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_eur_funding_lump_unlevered]
+run = "x_eur_funding"
+description = "Dauer in Jahren, lump, unlevered, Lauf x_eur_funding; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_sofr_savings_deposit]
+run = "x_sofr"
+description = "Dauer in Jahren, savings, deposit, Lauf x_sofr; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_sofr_savings_inflation]
+run = "x_sofr"
+description = "Dauer in Jahren, savings, inflation, Lauf x_sofr; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_sofr_savings_cash]
+run = "x_sofr"
+description = "Dauer in Jahren, savings, cash, Lauf x_sofr; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_sofr_savings_unlevered]
+run = "x_sofr"
+description = "Dauer in Jahren, savings, unlevered, Lauf x_sofr; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_sofr_lump_deposit]
+run = "x_sofr"
+description = "Dauer in Jahren, lump, deposit, Lauf x_sofr; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_sofr_lump_inflation]
+run = "x_sofr"
+description = "Dauer in Jahren, lump, inflation, Lauf x_sofr; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_sofr_lump_cash]
+run = "x_sofr"
+description = "Dauer in Jahren, lump, cash, Lauf x_sofr; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_sofr_lump_unlevered]
+run = "x_sofr"
+description = "Dauer in Jahren, lump, unlevered, Lauf x_sofr; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_gross_savings_deposit]
+run = "x_gross"
+description = "Dauer in Jahren, savings, deposit, Lauf x_gross; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_gross_savings_inflation]
+run = "x_gross"
+description = "Dauer in Jahren, savings, inflation, Lauf x_gross; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_gross_savings_cash]
+run = "x_gross"
+description = "Dauer in Jahren, savings, cash, Lauf x_gross; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_gross_savings_unlevered]
+run = "x_gross"
+description = "Dauer in Jahren, savings, unlevered, Lauf x_gross; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_gross_lump_deposit]
+run = "x_gross"
+description = "Dauer in Jahren, lump, deposit, Lauf x_gross; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_gross_lump_inflation]
+run = "x_gross"
+description = "Dauer in Jahren, lump, inflation, Lauf x_gross; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_gross_lump_cash]
+run = "x_gross"
+description = "Dauer in Jahren, lump, cash, Lauf x_gross; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_gross_lump_unlevered]
+run = "x_gross"
+description = "Dauer in Jahren, lump, unlevered, Lauf x_gross; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_gross_1998_savings_deposit]
+run = "x_gross_1998"
+description = "Dauer in Jahren, savings, deposit, Lauf x_gross_1998; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_gross_1998_savings_inflation]
+run = "x_gross_1998"
+description = "Dauer in Jahren, savings, inflation, Lauf x_gross_1998; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_gross_1998_savings_cash]
+run = "x_gross_1998"
+description = "Dauer in Jahren, savings, cash, Lauf x_gross_1998; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_gross_1998_savings_unlevered]
+run = "x_gross_1998"
+description = "Dauer in Jahren, savings, unlevered, Lauf x_gross_1998; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_gross_1998_lump_deposit]
+run = "x_gross_1998"
+description = "Dauer in Jahren, lump, deposit, Lauf x_gross_1998; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_gross_1998_lump_inflation]
+run = "x_gross_1998"
+description = "Dauer in Jahren, lump, inflation, Lauf x_gross_1998; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_gross_1998_lump_cash]
+run = "x_gross_1998"
+description = "Dauer in Jahren, lump, cash, Lauf x_gross_1998; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_gross_1998_lump_unlevered]
+run = "x_gross_1998"
+description = "Dauer in Jahren, lump, unlevered, Lauf x_gross_1998; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cash_daily_savings_cash]
+run = "x_cash_daily"
+description = "Spardauer Geldmarkt, Lauf x_cash_daily"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cash_daily_30_savings_cash]
+run = "x_cash_daily_30"
+description = "Spardauer Geldmarkt, Lauf x_cash_daily_30"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cash_eonia_savings_cash]
+run = "x_cash_eonia"
+description = "Spardauer Geldmarkt, Lauf x_cash_eonia"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_lump_mid_deposit]
+run = "x_lump_mid"
+description = "Einmalanlage zur Mitte der Raten, deposit; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_crisis_deposit]
+run = "x_end_year"
+description = "Spardauer ohne Enden in der Finanzkrise, deposit; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cap30_deposit]
+run = "x_months"
+description = "Spardauer bei Obergrenze 30 Jahre, deposit; 31 = bis 30 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_lump_mid_inflation]
+run = "x_lump_mid"
+description = "Einmalanlage zur Mitte der Raten, inflation; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_crisis_inflation]
+run = "x_end_year"
+description = "Spardauer ohne Enden in der Finanzkrise, inflation; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cap30_inflation]
+run = "x_months"
+description = "Spardauer bei Obergrenze 30 Jahre, inflation; 31 = bis 30 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_lump_mid_cash]
+run = "x_lump_mid"
+description = "Einmalanlage zur Mitte der Raten, cash; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_crisis_cash]
+run = "x_end_year"
+description = "Spardauer ohne Enden in der Finanzkrise, cash; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cap30_cash]
+run = "x_months"
+description = "Spardauer bei Obergrenze 30 Jahre, cash; 31 = bis 30 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_lump_mid_unlevered]
+run = "x_lump_mid"
+description = "Einmalanlage zur Mitte der Raten, unlevered; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_no_crisis_unlevered]
+run = "x_end_year"
+description = "Spardauer ohne Enden in der Finanzkrise, unlevered; 26 = bis 25 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cap30_unlevered]
+run = "x_months"
+description = "Spardauer bei Obergrenze 30 Jahre, unlevered; 31 = bis 30 keine"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cap30_starts]
+run = "x_months"
+description = "Startmonate bei 30 Jahren"
+unit = "anzahl"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cap30_windows]
+run = "x_months"
+description = "Fenster ohne Ueberlappung bei 30 Jahren"
+unit = "anzahl"
+decimals = 0
+public = true
+basis = "blind"
+status = "reviewed"
+replicated_by = "OpenAI Codex (zweiter Rechner)"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"
+
+[metric.x_cap30_max]
+run = "x_months"
+description = "Laengste Spardauer dieses Laufs (Einstellung, kein Ergebnis)"
+unit = "jahre"
+decimals = 0
+public = true
+basis = "script"
+status = "reviewed"
+reviewed_by = "OpenAI Codex, zweite Gegenprüfung, 2026-12-29"

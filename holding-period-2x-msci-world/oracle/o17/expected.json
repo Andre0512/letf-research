@@ -1,0 +1,29 @@
+{
+  "description": "Monate ohne Handelstag: Die Raten für August bis November 2010 kaufen zum Schluss des 2010-12-01, zu dessen Preisstand.",
+  "formulas": {
+    "main_savings_1x_deposit_01.q_201005": "16.625/12",
+    "main_savings_1x_inflation_25.q_200101": "402.625/415",
+    "main_savings_2x_cash_01.q_201005": "22/12.7",
+    "main_savings_2x_deposit_01.q_200912": "32/12",
+    "main_savings_2x_deposit_01.q_201005": "22/12",
+    "main_savings_2x_inflation_01.q_201005": "22/15",
+    "main_savings_2x_unlevered_01.q_201005": "22/16.625"
+  },
+  "metrics": {
+    "main_lump_2x_deposit_01.q_201005": 3.0,
+    "main_lump_2x_inflation_01.q_201005": 1.5,
+    "main_lump_2x_unlevered_01.q_201005": 1.6,
+    "main_savings_2x_deposit_01.misses": 0,
+    "main_savings_2x_deposit_01.starts": 340,
+    "min_starts_main": 60,
+    "savings_years_all_2x": 1,
+    "savings_years_cash_1x": 1,
+    "savings_years_cash_2x": 1,
+    "savings_years_deposit_1x": 1,
+    "savings_years_deposit_2x": 1,
+    "savings_years_inflation_1x": 26,
+    "savings_years_inflation_2x": 1,
+    "savings_years_unlevered_2x": 1
+  },
+  "tolerance_abs": 1e-9
+}

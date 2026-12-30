@@ -1,0 +1,42 @@
+{
+  "description": "Am 1. des Monats +10 %, am 2. -10 %: je Monat Faktor 0,96 für 2x und 0,99 für 1x.",
+  "formulas": {
+    "main_lump_1x_deposit_05.worst_ratio": "0.99**60",
+    "main_lump_2x_cash_05.worst_ratio": "0.96**60",
+    "main_lump_2x_deposit_01.worst_ratio": "0.96**12",
+    "main_lump_2x_deposit_05.worst_ratio": "0.96**60",
+    "main_lump_2x_deposit_15.worst_ratio": "0.96**180",
+    "main_lump_2x_deposit_25.worst_ratio": "0.96**300",
+    "main_lump_2x_inflation_05.worst_ratio": "0.96**60",
+    "main_lump_2x_unlevered_05.worst_ratio": "(0.96/0.99)**60",
+    "main_lump_2x_unlevered_15.worst_ratio": "(0.96/0.99)**180",
+    "main_lump_2x_unlevered_25.worst_ratio": "(0.96/0.99)**300",
+    "savings_worst_deposit_5y": "24*(1 - 0.96**60)/60"
+  },
+  "metrics": {
+    "lump_years_cash_1x": 26,
+    "lump_years_cash_2x": 26,
+    "lump_years_deposit_1x": 26,
+    "lump_years_deposit_2x": 26,
+    "lump_years_inflation_1x": 26,
+    "lump_years_inflation_2x": 26,
+    "lump_years_unlevered_2x": 26,
+    "main_lump_2x_deposit_01.misses": 348,
+    "main_lump_2x_deposit_01.worst_start": 200101,
+    "main_lump_2x_deposit_25.misses": 60,
+    "main_lump_2x_deposit_25.worst_start": 200101,
+    "main_lump_2x_unlevered_05.worst_start": 200101,
+    "main_savings_2x_deposit_05.worst_start": 200101,
+    "savings_starts_deposit_2x": 60,
+    "savings_windows_deposit_2x": 1,
+    "savings_years_all_2x": 26,
+    "savings_years_cash_1x": 26,
+    "savings_years_cash_2x": 26,
+    "savings_years_deposit_1x": 26,
+    "savings_years_deposit_2x": 26,
+    "savings_years_inflation_1x": 26,
+    "savings_years_inflation_2x": 26,
+    "savings_years_unlevered_2x": 26
+  },
+  "tolerance_abs": 1e-9
+}

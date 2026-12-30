@@ -1,0 +1,23 @@
+{
+  "description": "Jahreswerte der Preise bis 2009 gleich 1, ab 2010 gleich 2, auf Monate verteilt wie vor 1913, ohne Verkettung.",
+  "formulas": {
+    "main_lump_2x_inflation_01.q_200906": "2**(-11.5/12)",
+    "main_lump_2x_inflation_01.q_200912": "2**(-6.5/12)",
+    "main_lump_2x_inflation_01.worst_ratio": "2**(-11.5/12)"
+  },
+  "metrics": {
+    "lump_years_cash_1x": 1,
+    "lump_years_cash_2x": 1,
+    "lump_years_deposit_1x": 1,
+    "lump_years_deposit_2x": 1,
+    "lump_years_inflation_1x": 26,
+    "lump_years_inflation_2x": 26,
+    "lump_years_unlevered_2x": 1,
+    "main_lump_2x_deposit_25.worst_ratio": 1.0,
+    "main_lump_2x_inflation_01.misses": 24,
+    "main_lump_2x_inflation_05.worst_ratio": 0.5,
+    "main_lump_2x_inflation_15.worst_ratio": 0.5,
+    "main_lump_2x_inflation_25.worst_ratio": 0.5
+  },
+  "tolerance_abs": 1e-9
+}

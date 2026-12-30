@@ -1,0 +1,41 @@
+{
+  "description": "Einbruch nahe am Ende: am 1. +0,5 %, am 2030-12-15 -25 %. Er trifft alle Raten der Fenster mit Endmonat Dezember 2030.",
+  "formulas": {
+    "main_lump_2x_deposit_05.worst_ratio": "0.5*1.01**60",
+    "main_lump_2x_deposit_06.worst_ratio": "0.5*1.01**72",
+    "main_savings_1x_deposit_09.worst_ratio": "0.75*201*(1.005**108 - 1)/108",
+    "main_savings_1x_deposit_10.worst_ratio": "0.75*201*(1.005**120 - 1)/120",
+    "main_savings_2x_deposit_10.worst_ratio": "0.5*101*(1.01**120 - 1)/120",
+    "main_savings_2x_deposit_11.worst_ratio": "0.5*101*(1.01**132 - 1)/132",
+    "main_savings_2x_unlevered_11.worst_ratio": "0.5*101*(1.01**132 - 1)/(0.75*201*(1.005**132 - 1))",
+    "main_savings_2x_unlevered_12.worst_ratio": "0.5*101*(1.01**144 - 1)/(0.75*201*(1.005**144 - 1))",
+    "savings_worst_deposit_5y": "0.5*101*(1.01**60 - 1)/60"
+  },
+  "metrics": {
+    "hurdles_savings_earlier": 0,
+    "hurdles_savings_later": 4,
+    "lump_years_cash_1x": 5,
+    "lump_years_cash_2x": 6,
+    "lump_years_deposit_1x": 5,
+    "lump_years_deposit_2x": 6,
+    "lump_years_inflation_1x": 5,
+    "lump_years_inflation_2x": 6,
+    "lump_years_unlevered_2x": 7,
+    "main_savings_2x_deposit_05.worst_start": 202512,
+    "main_savings_2x_deposit_10.misses": 1,
+    "main_savings_2x_deposit_11.misses": 0,
+    "savings_starts_deposit_2x": 228,
+    "savings_starts_unlevered_2x": 216,
+    "savings_windows_deposit_2x": 2,
+    "savings_windows_unlevered_2x": 2,
+    "savings_years_all_2x": 12,
+    "savings_years_cash_1x": 10,
+    "savings_years_cash_2x": 11,
+    "savings_years_deposit_1x": 10,
+    "savings_years_deposit_2x": 11,
+    "savings_years_inflation_1x": 10,
+    "savings_years_inflation_2x": 11,
+    "savings_years_unlevered_2x": 12
+  },
+  "tolerance_abs": 1e-9
+}

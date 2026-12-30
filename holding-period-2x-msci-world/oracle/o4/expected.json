@@ -1,0 +1,27 @@
+{
+  "description": "Am 1. des Monats +0,5 %, am 2010-06-15 ein Einbruch, der bei 2x 90 Monate Zuwachs kostet.",
+  "formulas": {
+    "main_lump_2x_deposit_05.worst_ratio": "1.01**(-30)",
+    "main_lump_2x_deposit_07.worst_ratio": "1.01**(-6)",
+    "main_lump_2x_deposit_08.worst_ratio": "1.01**6",
+    "main_lump_2x_deposit_15.worst_ratio": "1.01**90",
+    "main_lump_2x_deposit_25.worst_ratio": "1.01**210",
+    "main_lump_2x_unlevered_05.worst_ratio": "(1.01/1.005)**60 * 2*1.01**(-90)/(1 + 1.01**(-90))"
+  },
+  "metrics": {
+    "lump_years_cash_1x": 6,
+    "lump_years_cash_2x": 8,
+    "lump_years_deposit_1x": 6,
+    "lump_years_deposit_2x": 8,
+    "lump_years_inflation_1x": 6,
+    "lump_years_inflation_2x": 8,
+    "lump_years_unlevered_2x": 10,
+    "main_lump_1x_deposit_05.misses": 60,
+    "main_lump_1x_deposit_06.misses": 0,
+    "main_lump_2x_deposit_07.misses": 84,
+    "main_lump_2x_deposit_08.misses": 0,
+    "main_lump_2x_unlevered_09.misses": 108,
+    "main_lump_2x_unlevered_10.misses": 0
+  },
+  "tolerance_abs": 1e-9
+}

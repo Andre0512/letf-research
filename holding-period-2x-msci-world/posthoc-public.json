@@ -1,0 +1,1597 @@
+{
+  "metrics": {
+    "x_cap30_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_months",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_months AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "31"
+    },
+    "x_cap30_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_months",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_months AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "27"
+    },
+    "x_cap30_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_months",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_months AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "30"
+    },
+    "x_cap30_max": {
+      "basis": "script",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_months",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_months AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "30"
+    },
+    "x_cap30_starts": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_months",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_months AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "anzahl",
+      "value": "293"
+    },
+    "x_cap30_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_months",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_months AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "31"
+    },
+    "x_cap30_windows": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_months",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_months AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "anzahl",
+      "value": "1"
+    },
+    "x_cash_daily_30_savings_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cash_daily_30",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cash_daily_30 AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_cash_daily_savings_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cash_daily",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cash_daily AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_cash_eonia_savings_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cash_eonia",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cash_eonia AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_cost_high_lump_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cost_high",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cost_high AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_cost_high_lump_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cost_high",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cost_high AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "23"
+    },
+    "x_cost_high_lump_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cost_high",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cost_high AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_cost_high_lump_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cost_high",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cost_high AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_cost_high_savings_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cost_high",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cost_high AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_cost_high_savings_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cost_high",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cost_high AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_cost_high_savings_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cost_high",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cost_high AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_cost_high_savings_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cost_high",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cost_high AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_cost_low_lump_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cost_low",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cost_low AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_cost_low_lump_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cost_low",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cost_low AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "21"
+    },
+    "x_cost_low_lump_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cost_low",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cost_low AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "23"
+    },
+    "x_cost_low_lump_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cost_low",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cost_low AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_cost_low_savings_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cost_low",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cost_low AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_cost_low_savings_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cost_low",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cost_low AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_cost_low_savings_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cost_low",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cost_low AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_cost_low_savings_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_cost_low",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_cost_low AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_eur_funding_lump_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_eur_funding",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_eur_funding AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_eur_funding_lump_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_eur_funding",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_eur_funding AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "25"
+    },
+    "x_eur_funding_lump_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_eur_funding",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_eur_funding AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_eur_funding_lump_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_eur_funding",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_eur_funding AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_eur_funding_savings_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_eur_funding",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_eur_funding AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_eur_funding_savings_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_eur_funding",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_eur_funding AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_eur_funding_savings_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_eur_funding",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_eur_funding AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_eur_funding_savings_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_eur_funding",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_eur_funding AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_first_day_lump_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_first_day",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_first_day AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_first_day_lump_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_first_day",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_first_day AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "23"
+    },
+    "x_first_day_lump_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_first_day",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_first_day AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "25"
+    },
+    "x_first_day_lump_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_first_day",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_first_day AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_first_day_savings_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_first_day",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_first_day AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_first_day_savings_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_first_day",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_first_day AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_first_day_savings_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_first_day",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_first_day AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_first_day_savings_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_first_day",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_first_day AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_gross_1998_lump_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_gross_1998",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_gross_1998 AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_gross_1998_lump_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_gross_1998",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_gross_1998 AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "21"
+    },
+    "x_gross_1998_lump_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_gross_1998",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_gross_1998 AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "23"
+    },
+    "x_gross_1998_lump_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_gross_1998",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_gross_1998 AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_gross_1998_savings_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_gross_1998",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_gross_1998 AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_gross_1998_savings_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_gross_1998",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_gross_1998 AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_gross_1998_savings_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_gross_1998",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_gross_1998 AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_gross_1998_savings_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_gross_1998",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_gross_1998 AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_gross_lump_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_gross",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_gross AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_gross_lump_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_gross",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_gross AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "21"
+    },
+    "x_gross_lump_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_gross",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_gross AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "23"
+    },
+    "x_gross_lump_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_gross",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_gross AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_gross_savings_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_gross",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_gross AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_gross_savings_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_gross",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_gross AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_gross_savings_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_gross",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_gross AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_gross_savings_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_gross",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_gross AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_lump_mid_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_lump_mid",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_lump_mid AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_lump_mid_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_lump_mid",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_lump_mid AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_lump_mid_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_lump_mid",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_lump_mid AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_lump_mid_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_lump_mid",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_lump_mid AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_mid_month_lump_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_mid_month",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_mid_month AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_mid_month_lump_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_mid_month",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_mid_month AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "23"
+    },
+    "x_mid_month_lump_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_mid_month",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_mid_month AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "24"
+    },
+    "x_mid_month_lump_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_mid_month",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_mid_month AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_mid_month_savings_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_mid_month",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_mid_month AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_mid_month_savings_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_mid_month",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_mid_month AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_mid_month_savings_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_mid_month",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_mid_month AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_mid_month_savings_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_mid_month",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_mid_month AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_no_cost_lump_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_no_cost",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_no_cost AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_no_cost_lump_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_no_cost",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_no_cost AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "21"
+    },
+    "x_no_cost_lump_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_no_cost",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_no_cost AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "23"
+    },
+    "x_no_cost_lump_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_no_cost",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_no_cost AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_no_cost_savings_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_no_cost",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_no_cost AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_no_cost_savings_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_no_cost",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_no_cost AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_no_cost_savings_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_no_cost",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_no_cost AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_no_cost_savings_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_no_cost",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_no_cost AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_no_crisis_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_end_year",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_end_year AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_no_crisis_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_end_year",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_end_year AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "21"
+    },
+    "x_no_crisis_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_end_year",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_end_year AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_no_crisis_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_end_year",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_end_year AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_no_spread_lump_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_no_spread",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_no_spread AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_no_spread_lump_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_no_spread",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_no_spread AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "21"
+    },
+    "x_no_spread_lump_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_no_spread",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_no_spread AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "23"
+    },
+    "x_no_spread_lump_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_no_spread",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_no_spread AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_no_spread_savings_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_no_spread",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_no_spread AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_no_spread_savings_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_no_spread",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_no_spread AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_no_spread_savings_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_no_spread",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_no_spread AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_no_spread_savings_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_no_spread",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_no_spread AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_sofr_lump_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_sofr",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_sofr AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_sofr_lump_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_sofr",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_sofr AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "23"
+    },
+    "x_sofr_lump_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_sofr",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_sofr AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "25"
+    },
+    "x_sofr_lump_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_sofr",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_sofr AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_sofr_savings_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_sofr",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_sofr AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_sofr_savings_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_sofr",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_sofr AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_sofr_savings_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_sofr",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_sofr AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_sofr_savings_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_sofr",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_sofr AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_usd_cost_low_lump_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_usd_cost_low",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_usd_cost_low AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_usd_cost_low_lump_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_usd_cost_low",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_usd_cost_low AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "16"
+    },
+    "x_usd_cost_low_lump_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_usd_cost_low",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_usd_cost_low AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "23"
+    },
+    "x_usd_cost_low_lump_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_usd_cost_low",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_usd_cost_low AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_usd_cost_low_savings_cash": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_usd_cost_low",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_usd_cost_low AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_usd_cost_low_savings_deposit": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_usd_cost_low",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_usd_cost_low AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "25"
+    },
+    "x_usd_cost_low_savings_inflation": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_usd_cost_low",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_usd_cost_low AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    },
+    "x_usd_cost_low_savings_unlevered": {
+      "basis": "blind",
+      "decimals": 0,
+      "replicated_by": "OpenAI Codex (zweiter Rechner)",
+      "reviewed_by": "OpenAI Codex, zweite Gegenprüfung, 2026-12-29",
+      "run": "x_usd_cost_low",
+      "source": {
+        "code_ref": "sha256:3010d8e6ad4b6ebb26e0fe7e8f664b8b047ed51db9b99952ce869f77d2fa5c5d",
+        "command": "python3 -I analysis/robustness/extra.py EINGABEORDNER x_usd_cost_low AUSGABEORDNER",
+        "data_hash": "sha256:422268caa8cb23b1503aa4529c17e84e23e3b42846f814d12d015b6eea5f2dd9",
+        "historical_command": "bash reproduce.sh robustness"
+      },
+      "unit": "jahre",
+      "value": "26"
+    }
+  },
+  "posthoc_results_sha256": "b64b46e1a0c9a29fa67cb620bf932e454511b6db6cf5f02c141c192a2cce6acf",
+  "posthoc_sha256": "f14f157039de3bd4edc564b5255d6a61cfa902b8646305949ca36f1b61f4b921",
+  "version": 1
+}

@@ -1,0 +1,322 @@
+# Ergebnis-Matrix zu plan.md, Abschnitt 9. Ausgewertet wird nur der Sparplan im Hauptteil des Hauptlaufs; genau ein
+# Ausgang gilt. Ein Ausgang je Kombination der Hürden, damit der Wert 26 (keine Spardauer gefunden) nie im Schlusssatz
+# erscheint. Die id nennt die erreichten Hürden. Der Vergleich mit der Einmalanlage und der Härtetest stehen nicht hier,
+# ihre festen Sätze stehen in plan.md.
+# Ein umgekehrter Schrägstrich am Zeilenende fügt den Schlusssatz zu einer einzigen Zeile zusammen.
+never = [
+  "Eine Empfehlung, 2x zu kaufen, zu besparen, zu halten oder zu verkaufen.",
+  "Eine Empfehlung für Sparplan oder Einmalanlage.",
+  "Eine Prognose für künftige Einstiege.",
+  "Eine Garantie oder Sicherheit ab einer Spardauer oder Haltedauer.",
+  "Eine beste oder richtige Spardauer oder Haltedauer.",
+  "Eine Mindesthaltedauer.",
+  "Ein Satz mit man sollte.",
+  "Eine Ursache für Unterschiede zwischen Sparplan und Einmalanlage.",
+  "Eine Ursache für Unterschiede zwischen Einstiegen vor und ab November 1914.",
+  "Eine Quote oder Wahrscheinlichkeit aus der Zahl der Startmonate.",
+]
+
+[[outcome]]
+id = "main_not_evaluable"
+conclusion = """\
+Für einen monatlichen Sparplan in ein simuliertes, täglich auf 2x zurückgesetztes Investment auf den MSCI World in \
+Euro, nach angenommenen Kosten, beantwortet diese Studie die Frage nicht, weil mindestens eine Spardauer zu wenige \
+Startmonate hat."""
+when = [
+  { key = "min_starts_main", op = "<", value = 300 },
+]
+
+[[outcome]]
+id = "none"
+conclusion = """\
+Bei einem monatlichen Sparplan in ein simuliertes, täglich auf 2x zurückgesetztes Investment auf den MSCI World in \
+Euro, nach angenommenen Kosten, gab es für keine der vier Hürden eine Spardauer, von der an bis 25 Jahre \
+kein geprüfter Startmonat sie verfehlte. \
+Das gilt für Einsatz, Inflation, Geldmarkt und Index ohne Hebel (nach Kosten). \
+Geprüft sind nur ganze Jahre von 1 bis 25 und Startmonate ab Juli 1972, mit Daten bis November 2026. \
+Das beschreibt vergangene Daten und sagt nichts über künftige Einstiege."""
+when = [
+  { key = "min_starts_main", op = ">=", value = 300 },
+  { key = "savings_years_deposit_2x", op = "==", value = 26 },
+  { key = "savings_years_inflation_2x", op = "==", value = 26 },
+  { key = "savings_years_cash_2x", op = "==", value = 26 },
+  { key = "savings_years_unlevered_2x", op = "==", value = 26 },
+]
+
+[[outcome]]
+id = "deposit"
+conclusion = """\
+Bei einem monatlichen Sparplan in ein simuliertes, täglich auf 2x zurückgesetztes Investment auf den MSCI World in \
+Euro, nach angenommenen Kosten, gab es für eine der vier Hürden eine Spardauer, von der an bis 25 Jahre \
+kein geprüfter Startmonat sie verfehlte, für die anderen drei nicht. \
+Diese Spardauer in Jahren: Einsatz {{m:savings_years_deposit_2x}}. \
+Keine gefunden: Inflation, Geldmarkt, Index ohne Hebel (nach Kosten). \
+Geprüft sind nur ganze Jahre von 1 bis 25 und Startmonate ab Juli 1972, mit Daten bis November 2026. \
+Das beschreibt vergangene Daten und sagt nichts über künftige Einstiege."""
+when = [
+  { key = "min_starts_main", op = ">=", value = 300 },
+  { key = "savings_years_deposit_2x", op = "<=", value = 25 },
+  { key = "savings_years_inflation_2x", op = "==", value = 26 },
+  { key = "savings_years_cash_2x", op = "==", value = 26 },
+  { key = "savings_years_unlevered_2x", op = "==", value = 26 },
+]
+
+[[outcome]]
+id = "inflation"
+conclusion = """\
+Bei einem monatlichen Sparplan in ein simuliertes, täglich auf 2x zurückgesetztes Investment auf den MSCI World in \
+Euro, nach angenommenen Kosten, gab es für eine der vier Hürden eine Spardauer, von der an bis 25 Jahre \
+kein geprüfter Startmonat sie verfehlte, für die anderen drei nicht. \
+Diese Spardauer in Jahren: Inflation {{m:savings_years_inflation_2x}}. \
+Keine gefunden: Einsatz, Geldmarkt, Index ohne Hebel (nach Kosten). \
+Geprüft sind nur ganze Jahre von 1 bis 25 und Startmonate ab Juli 1972, mit Daten bis November 2026. \
+Das beschreibt vergangene Daten und sagt nichts über künftige Einstiege."""
+when = [
+  { key = "min_starts_main", op = ">=", value = 300 },
+  { key = "savings_years_deposit_2x", op = "==", value = 26 },
+  { key = "savings_years_inflation_2x", op = "<=", value = 25 },
+  { key = "savings_years_cash_2x", op = "==", value = 26 },
+  { key = "savings_years_unlevered_2x", op = "==", value = 26 },
+]
+
+[[outcome]]
+id = "cash"
+conclusion = """\
+Bei einem monatlichen Sparplan in ein simuliertes, täglich auf 2x zurückgesetztes Investment auf den MSCI World in \
+Euro, nach angenommenen Kosten, gab es für eine der vier Hürden eine Spardauer, von der an bis 25 Jahre \
+kein geprüfter Startmonat sie verfehlte, für die anderen drei nicht. \
+Diese Spardauer in Jahren: Geldmarkt {{m:savings_years_cash_2x}}. \
+Keine gefunden: Einsatz, Inflation, Index ohne Hebel (nach Kosten). \
+Geprüft sind nur ganze Jahre von 1 bis 25 und Startmonate ab Juli 1972, mit Daten bis November 2026. \
+Das beschreibt vergangene Daten und sagt nichts über künftige Einstiege."""
+when = [
+  { key = "min_starts_main", op = ">=", value = 300 },
+  { key = "savings_years_deposit_2x", op = "==", value = 26 },
+  { key = "savings_years_inflation_2x", op = "==", value = 26 },
+  { key = "savings_years_cash_2x", op = "<=", value = 25 },
+  { key = "savings_years_unlevered_2x", op = "==", value = 26 },
+]
+
+[[outcome]]
+id = "unlevered"
+conclusion = """\
+Bei einem monatlichen Sparplan in ein simuliertes, täglich auf 2x zurückgesetztes Investment auf den MSCI World in \
+Euro, nach angenommenen Kosten, gab es für eine der vier Hürden eine Spardauer, von der an bis 25 Jahre \
+kein geprüfter Startmonat sie verfehlte, für die anderen drei nicht. \
+Diese Spardauer in Jahren: Index ohne Hebel (nach Kosten) {{m:savings_years_unlevered_2x}}. \
+Keine gefunden: Einsatz, Inflation, Geldmarkt. \
+Geprüft sind nur ganze Jahre von 1 bis 25 und Startmonate ab Juli 1972, mit Daten bis November 2026. \
+Das beschreibt vergangene Daten und sagt nichts über künftige Einstiege."""
+when = [
+  { key = "min_starts_main", op = ">=", value = 300 },
+  { key = "savings_years_deposit_2x", op = "==", value = 26 },
+  { key = "savings_years_inflation_2x", op = "==", value = 26 },
+  { key = "savings_years_cash_2x", op = "==", value = 26 },
+  { key = "savings_years_unlevered_2x", op = "<=", value = 25 },
+]
+
+[[outcome]]
+id = "deposit_inflation"
+conclusion = """\
+Bei einem monatlichen Sparplan in ein simuliertes, täglich auf 2x zurückgesetztes Investment auf den MSCI World in \
+Euro, nach angenommenen Kosten, gab es für zwei der vier Hürden eine Spardauer, von der an bis 25 Jahre \
+kein geprüfter Startmonat sie verfehlte, für die anderen zwei nicht. \
+Diese Spardauer in Jahren: Einsatz {{m:savings_years_deposit_2x}}, Inflation {{m:savings_years_inflation_2x}}. \
+Keine gefunden: Geldmarkt, Index ohne Hebel (nach Kosten). \
+Geprüft sind nur ganze Jahre von 1 bis 25 und Startmonate ab Juli 1972, mit Daten bis November 2026. \
+Das beschreibt vergangene Daten und sagt nichts über künftige Einstiege."""
+when = [
+  { key = "min_starts_main", op = ">=", value = 300 },
+  { key = "savings_years_deposit_2x", op = "<=", value = 25 },
+  { key = "savings_years_inflation_2x", op = "<=", value = 25 },
+  { key = "savings_years_cash_2x", op = "==", value = 26 },
+  { key = "savings_years_unlevered_2x", op = "==", value = 26 },
+]
+
+[[outcome]]
+id = "deposit_cash"
+conclusion = """\
+Bei einem monatlichen Sparplan in ein simuliertes, täglich auf 2x zurückgesetztes Investment auf den MSCI World in \
+Euro, nach angenommenen Kosten, gab es für zwei der vier Hürden eine Spardauer, von der an bis 25 Jahre \
+kein geprüfter Startmonat sie verfehlte, für die anderen zwei nicht. \
+Diese Spardauer in Jahren: Einsatz {{m:savings_years_deposit_2x}}, Geldmarkt {{m:savings_years_cash_2x}}. \
+Keine gefunden: Inflation, Index ohne Hebel (nach Kosten). \
+Geprüft sind nur ganze Jahre von 1 bis 25 und Startmonate ab Juli 1972, mit Daten bis November 2026. \
+Das beschreibt vergangene Daten und sagt nichts über künftige Einstiege."""
+when = [
+  { key = "min_starts_main", op = ">=", value = 300 },
+  { key = "savings_years_deposit_2x", op = "<=", value = 25 },
+  { key = "savings_years_inflation_2x", op = "==", value = 26 },
+  { key = "savings_years_cash_2x", op = "<=", value = 25 },
+  { key = "savings_years_unlevered_2x", op = "==", value = 26 },
+]
+
+[[outcome]]
+id = "deposit_unlevered"
+conclusion = """\
+Bei einem monatlichen Sparplan in ein simuliertes, täglich auf 2x zurückgesetztes Investment auf den MSCI World in \
+Euro, nach angenommenen Kosten, gab es für zwei der vier Hürden eine Spardauer, von der an bis 25 Jahre \
+kein geprüfter Startmonat sie verfehlte, für die anderen zwei nicht. \
+Diese Spardauer in Jahren: Einsatz {{m:savings_years_deposit_2x}}, \
+Index ohne Hebel (nach Kosten) {{m:savings_years_unlevered_2x}}. \
+Keine gefunden: Inflation, Geldmarkt. \
+Geprüft sind nur ganze Jahre von 1 bis 25 und Startmonate ab Juli 1972, mit Daten bis November 2026. \
+Das beschreibt vergangene Daten und sagt nichts über künftige Einstiege."""
+when = [
+  { key = "min_starts_main", op = ">=", value = 300 },
+  { key = "savings_years_deposit_2x", op = "<=", value = 25 },
+  { key = "savings_years_inflation_2x", op = "==", value = 26 },
+  { key = "savings_years_cash_2x", op = "==", value = 26 },
+  { key = "savings_years_unlevered_2x", op = "<=", value = 25 },
+]
+
+[[outcome]]
+id = "inflation_cash"
+conclusion = """\
+Bei einem monatlichen Sparplan in ein simuliertes, täglich auf 2x zurückgesetztes Investment auf den MSCI World in \
+Euro, nach angenommenen Kosten, gab es für zwei der vier Hürden eine Spardauer, von der an bis 25 Jahre \
+kein geprüfter Startmonat sie verfehlte, für die anderen zwei nicht. \
+Diese Spardauer in Jahren: Inflation {{m:savings_years_inflation_2x}}, Geldmarkt {{m:savings_years_cash_2x}}. \
+Keine gefunden: Einsatz, Index ohne Hebel (nach Kosten). \
+Geprüft sind nur ganze Jahre von 1 bis 25 und Startmonate ab Juli 1972, mit Daten bis November 2026. \
+Das beschreibt vergangene Daten und sagt nichts über künftige Einstiege."""
+when = [
+  { key = "min_starts_main", op = ">=", value = 300 },
+  { key = "savings_years_deposit_2x", op = "==", value = 26 },
+  { key = "savings_years_inflation_2x", op = "<=", value = 25 },
+  { key = "savings_years_cash_2x", op = "<=", value = 25 },
+  { key = "savings_years_unlevered_2x", op = "==", value = 26 },
+]
+
+[[outcome]]
+id = "inflation_unlevered"
+conclusion = """\
+Bei einem monatlichen Sparplan in ein simuliertes, täglich auf 2x zurückgesetztes Investment auf den MSCI World in \
+Euro, nach angenommenen Kosten, gab es für zwei der vier Hürden eine Spardauer, von der an bis 25 Jahre \
+kein geprüfter Startmonat sie verfehlte, für die anderen zwei nicht. \
+Diese Spardauer in Jahren: Inflation {{m:savings_years_inflation_2x}}, \
+Index ohne Hebel (nach Kosten) {{m:savings_years_unlevered_2x}}. \
+Keine gefunden: Einsatz, Geldmarkt. \
+Geprüft sind nur ganze Jahre von 1 bis 25 und Startmonate ab Juli 1972, mit Daten bis November 2026. \
+Das beschreibt vergangene Daten und sagt nichts über künftige Einstiege."""
+when = [
+  { key = "min_starts_main", op = ">=", value = 300 },
+  { key = "savings_years_deposit_2x", op = "==", value = 26 },
+  { key = "savings_years_inflation_2x", op = "<=", value = 25 },
+  { key = "savings_years_cash_2x", op = "==", value = 26 },
+  { key = "savings_years_unlevered_2x", op = "<=", value = 25 },
+]
+
+[[outcome]]
+id = "cash_unlevered"
+conclusion = """\
+Bei einem monatlichen Sparplan in ein simuliertes, täglich auf 2x zurückgesetztes Investment auf den MSCI World in \
+Euro, nach angenommenen Kosten, gab es für zwei der vier Hürden eine Spardauer, von der an bis 25 Jahre \
+kein geprüfter Startmonat sie verfehlte, für die anderen zwei nicht. \
+Diese Spardauer in Jahren: Geldmarkt {{m:savings_years_cash_2x}}, \
+Index ohne Hebel (nach Kosten) {{m:savings_years_unlevered_2x}}. \
+Keine gefunden: Einsatz, Inflation. \
+Geprüft sind nur ganze Jahre von 1 bis 25 und Startmonate ab Juli 1972, mit Daten bis November 2026. \
+Das beschreibt vergangene Daten und sagt nichts über künftige Einstiege."""
+when = [
+  { key = "min_starts_main", op = ">=", value = 300 },
+  { key = "savings_years_deposit_2x", op = "==", value = 26 },
+  { key = "savings_years_inflation_2x", op = "==", value = 26 },
+  { key = "savings_years_cash_2x", op = "<=", value = 25 },
+  { key = "savings_years_unlevered_2x", op = "<=", value = 25 },
+]
+
+[[outcome]]
+id = "deposit_inflation_cash"
+conclusion = """\
+Bei einem monatlichen Sparplan in ein simuliertes, täglich auf 2x zurückgesetztes Investment auf den MSCI World in \
+Euro, nach angenommenen Kosten, gab es für drei der vier Hürden eine Spardauer, von der an bis 25 Jahre \
+kein geprüfter Startmonat sie verfehlte, für die vierte nicht. \
+Diese Spardauer in Jahren: Einsatz {{m:savings_years_deposit_2x}}, Inflation {{m:savings_years_inflation_2x}}, \
+Geldmarkt {{m:savings_years_cash_2x}}. \
+Keine gefunden: Index ohne Hebel (nach Kosten). \
+Geprüft sind nur ganze Jahre von 1 bis 25 und Startmonate ab Juli 1972, mit Daten bis November 2026. \
+Das beschreibt vergangene Daten und sagt nichts über künftige Einstiege."""
+when = [
+  { key = "min_starts_main", op = ">=", value = 300 },
+  { key = "savings_years_deposit_2x", op = "<=", value = 25 },
+  { key = "savings_years_inflation_2x", op = "<=", value = 25 },
+  { key = "savings_years_cash_2x", op = "<=", value = 25 },
+  { key = "savings_years_unlevered_2x", op = "==", value = 26 },
+]
+
+[[outcome]]
+id = "deposit_inflation_unlevered"
+conclusion = """\
+Bei einem monatlichen Sparplan in ein simuliertes, täglich auf 2x zurückgesetztes Investment auf den MSCI World in \
+Euro, nach angenommenen Kosten, gab es für drei der vier Hürden eine Spardauer, von der an bis 25 Jahre \
+kein geprüfter Startmonat sie verfehlte, für die vierte nicht. \
+Diese Spardauer in Jahren: Einsatz {{m:savings_years_deposit_2x}}, Inflation {{m:savings_years_inflation_2x}}, \
+Index ohne Hebel (nach Kosten) {{m:savings_years_unlevered_2x}}. \
+Keine gefunden: Geldmarkt. \
+Geprüft sind nur ganze Jahre von 1 bis 25 und Startmonate ab Juli 1972, mit Daten bis November 2026. \
+Das beschreibt vergangene Daten und sagt nichts über künftige Einstiege."""
+when = [
+  { key = "min_starts_main", op = ">=", value = 300 },
+  { key = "savings_years_deposit_2x", op = "<=", value = 25 },
+  { key = "savings_years_inflation_2x", op = "<=", value = 25 },
+  { key = "savings_years_cash_2x", op = "==", value = 26 },
+  { key = "savings_years_unlevered_2x", op = "<=", value = 25 },
+]
+
+[[outcome]]
+id = "deposit_cash_unlevered"
+conclusion = """\
+Bei einem monatlichen Sparplan in ein simuliertes, täglich auf 2x zurückgesetztes Investment auf den MSCI World in \
+Euro, nach angenommenen Kosten, gab es für drei der vier Hürden eine Spardauer, von der an bis 25 Jahre \
+kein geprüfter Startmonat sie verfehlte, für die vierte nicht. \
+Diese Spardauer in Jahren: Einsatz {{m:savings_years_deposit_2x}}, Geldmarkt {{m:savings_years_cash_2x}}, \
+Index ohne Hebel (nach Kosten) {{m:savings_years_unlevered_2x}}. \
+Keine gefunden: Inflation. \
+Geprüft sind nur ganze Jahre von 1 bis 25 und Startmonate ab Juli 1972, mit Daten bis November 2026. \
+Das beschreibt vergangene Daten und sagt nichts über künftige Einstiege."""
+when = [
+  { key = "min_starts_main", op = ">=", value = 300 },
+  { key = "savings_years_deposit_2x", op = "<=", value = 25 },
+  { key = "savings_years_inflation_2x", op = "==", value = 26 },
+  { key = "savings_years_cash_2x", op = "<=", value = 25 },
+  { key = "savings_years_unlevered_2x", op = "<=", value = 25 },
+]
+
+[[outcome]]
+id = "inflation_cash_unlevered"
+conclusion = """\
+Bei einem monatlichen Sparplan in ein simuliertes, täglich auf 2x zurückgesetztes Investment auf den MSCI World in \
+Euro, nach angenommenen Kosten, gab es für drei der vier Hürden eine Spardauer, von der an bis 25 Jahre \
+kein geprüfter Startmonat sie verfehlte, für die vierte nicht. \
+Diese Spardauer in Jahren: Inflation {{m:savings_years_inflation_2x}}, Geldmarkt {{m:savings_years_cash_2x}}, \
+Index ohne Hebel (nach Kosten) {{m:savings_years_unlevered_2x}}. \
+Keine gefunden: Einsatz. \
+Geprüft sind nur ganze Jahre von 1 bis 25 und Startmonate ab Juli 1972, mit Daten bis November 2026. \
+Das beschreibt vergangene Daten und sagt nichts über künftige Einstiege."""
+when = [
+  { key = "min_starts_main", op = ">=", value = 300 },
+  { key = "savings_years_deposit_2x", op = "==", value = 26 },
+  { key = "savings_years_inflation_2x", op = "<=", value = 25 },
+  { key = "savings_years_cash_2x", op = "<=", value = 25 },
+  { key = "savings_years_unlevered_2x", op = "<=", value = 25 },
+]
+
+[[outcome]]
+id = "all"
+conclusion = """\
+Bei einem monatlichen Sparplan in ein simuliertes, täglich auf 2x zurückgesetztes Investment auf den MSCI World in \
+Euro, nach angenommenen Kosten, gab es für alle vier Hürden eine Spardauer, von der an bis 25 Jahre \
+kein geprüfter Startmonat sie verfehlte. \
+Diese Spardauer in Jahren: Einsatz {{m:savings_years_deposit_2x}}, Inflation {{m:savings_years_inflation_2x}}, \
+Geldmarkt {{m:savings_years_cash_2x}}, Index ohne Hebel (nach Kosten) {{m:savings_years_unlevered_2x}}; \
+alle vier zusammen {{m:savings_years_all_2x}}. \
+Geprüft sind nur ganze Jahre von 1 bis 25 und Startmonate ab Juli 1972, mit Daten bis November 2026. \
+Das beschreibt vergangene Daten und sagt nichts über künftige Einstiege."""
+when = [
+  { key = "min_starts_main", op = ">=", value = 300 },
+  { key = "savings_years_deposit_2x", op = "<=", value = 25 },
+  { key = "savings_years_inflation_2x", op = "<=", value = 25 },
+  { key = "savings_years_cash_2x", op = "<=", value = 25 },
+  { key = "savings_years_unlevered_2x", op = "<=", value = 25 },
+]

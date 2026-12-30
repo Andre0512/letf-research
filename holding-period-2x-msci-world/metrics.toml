@@ -1,0 +1,519 @@
+# Kennzahlen zu plan.md, Abschnitt 6. savings_ ist der Sparplan (Hauptteil), lump_ die Einmalanlage (Vergleich).
+# Bei savings_years_* und lump_years_* ist 26 keine Dauer: bis 25 Jahre keine gefunden.
+
+[param]
+max_years = "25"
+min_starts = "300"
+first_start_main = "Juli 1972"
+last_start_fixed = "November 2001"
+data_end = "November 2026"
+fee_2x = "0,60 %"
+fee_1x = "0,20 %"
+financing_spread = "0,50 %"
+fee_2x_low = "0,50 %"
+financing_spread_low = "0,02963 %"
+financing_spread_high = "1,50 %"
+tax_rate = "26,375 %"
+tax_exempt_share = "30 %"
+
+# Sparplan, MSCI World in Euro, 2x: gereicht ab N Jahren.
+[metric.savings_years_deposit_2x]
+unit = "jahre"
+decimals = 0
+public = true
+
+[metric.savings_years_inflation_2x]
+unit = "jahre"
+decimals = 0
+public = true
+
+[metric.savings_years_cash_2x]
+unit = "jahre"
+decimals = 0
+public = true
+
+[metric.savings_years_unlevered_2x]
+unit = "jahre"
+decimals = 0
+public = true
+
+[metric.savings_years_all_2x]
+unit = "jahre"
+decimals = 0
+public = true
+
+# Sparplan, 1x zum Vergleich.
+[metric.savings_years_deposit_1x]
+unit = "jahre"
+decimals = 0
+public = true
+
+[metric.savings_years_inflation_1x]
+unit = "jahre"
+decimals = 0
+public = true
+
+[metric.savings_years_cash_1x]
+unit = "jahre"
+decimals = 0
+public = true
+
+# Startmonate bei der Dauer savings_years_<h>_2x, beim Wert 26 bei 25 Jahren.
+[metric.savings_starts_deposit_2x]
+unit = "anzahl"
+decimals = 0
+public = true
+
+[metric.savings_starts_inflation_2x]
+unit = "anzahl"
+decimals = 0
+public = true
+
+[metric.savings_starts_cash_2x]
+unit = "anzahl"
+decimals = 0
+public = true
+
+[metric.savings_starts_unlevered_2x]
+unit = "anzahl"
+decimals = 0
+public = true
+
+# Nicht überlappende Fenster bei derselben Dauer.
+[metric.savings_windows_deposit_2x]
+unit = "anzahl"
+decimals = 0
+public = true
+
+[metric.savings_windows_inflation_2x]
+unit = "anzahl"
+decimals = 0
+public = true
+
+[metric.savings_windows_cash_2x]
+unit = "anzahl"
+decimals = 0
+public = true
+
+[metric.savings_windows_unlevered_2x]
+unit = "anzahl"
+decimals = 0
+public = true
+
+# Kleinstes Verhältnis zur Hürde, Sparplan, 2x. Ob verfehlt, entscheidet der ungerundete Wert.
+[metric.savings_worst_deposit_5y]
+unit = "faktor"
+decimals = 3
+public = true
+
+[metric.savings_worst_deposit_15y]
+unit = "faktor"
+decimals = 3
+public = true
+
+[metric.savings_worst_deposit_25y]
+unit = "faktor"
+decimals = 3
+public = true
+
+[metric.savings_worst_inflation_5y]
+unit = "faktor"
+decimals = 3
+public = true
+
+[metric.savings_worst_inflation_15y]
+unit = "faktor"
+decimals = 3
+public = true
+
+[metric.savings_worst_inflation_25y]
+unit = "faktor"
+decimals = 3
+public = true
+
+[metric.savings_worst_cash_5y]
+unit = "faktor"
+decimals = 3
+public = true
+
+[metric.savings_worst_cash_15y]
+unit = "faktor"
+decimals = 3
+public = true
+
+[metric.savings_worst_cash_25y]
+unit = "faktor"
+decimals = 3
+public = true
+
+[metric.savings_worst_unlevered_5y]
+unit = "faktor"
+decimals = 3
+public = true
+
+[metric.savings_worst_unlevered_15y]
+unit = "faktor"
+decimals = 3
+public = true
+
+[metric.savings_worst_unlevered_25y]
+unit = "faktor"
+decimals = 3
+public = true
+
+# Einmalanlage, MSCI World in Euro: gereicht ab N Jahren, 2x und 1x.
+[metric.lump_years_deposit_2x]
+unit = "jahre"
+decimals = 0
+public = true
+
+[metric.lump_years_inflation_2x]
+unit = "jahre"
+decimals = 0
+public = true
+
+[metric.lump_years_cash_2x]
+unit = "jahre"
+decimals = 0
+public = true
+
+[metric.lump_years_unlevered_2x]
+unit = "jahre"
+decimals = 0
+public = true
+
+[metric.lump_years_deposit_1x]
+unit = "jahre"
+decimals = 0
+public = true
+
+[metric.lump_years_inflation_1x]
+unit = "jahre"
+decimals = 0
+public = true
+
+[metric.lump_years_cash_1x]
+unit = "jahre"
+decimals = 0
+public = true
+
+# Größen, die den festen Satz zu Sparplan und Einmalanlage in plan.md, Abschnitt 9, auswählen.
+[metric.hurdles_savings_later]
+unit = "anzahl"
+decimals = 0
+public = true
+
+[metric.hurdles_savings_earlier]
+unit = "anzahl"
+decimals = 0
+public = true
+
+# Kleinste Zahl der Startmonate über alle Dauern, Hauptteil; für Sparplan und Einmalanlage gleich.
+[metric.min_starts_main]
+unit = "anzahl"
+decimals = 0
+public = true
+
+# Härtetest US-Aktien, Sparplan: privat, weil die Tageswerte 1885 bis 1927 nicht exportiert werden dürfen.
+# Startmonate bis Oktober 1914.
+[metric.savings_years_deposit_2x_us_pre]
+unit = "jahre"
+decimals = 0
+public = false
+
+[metric.savings_years_inflation_2x_us_pre]
+unit = "jahre"
+decimals = 0
+public = false
+
+[metric.savings_years_cash_2x_us_pre]
+unit = "jahre"
+decimals = 0
+public = false
+
+[metric.savings_years_unlevered_2x_us_pre]
+unit = "jahre"
+decimals = 0
+public = false
+
+# Startmonate ab November 1914.
+[metric.savings_years_deposit_2x_us_post]
+unit = "jahre"
+decimals = 0
+public = false
+
+[metric.savings_years_inflation_2x_us_post]
+unit = "jahre"
+decimals = 0
+public = false
+
+[metric.savings_years_cash_2x_us_post]
+unit = "jahre"
+decimals = 0
+public = false
+
+[metric.savings_years_unlevered_2x_us_post]
+unit = "jahre"
+decimals = 0
+public = false
+
+# Größen, die den festen Satz zum Härtetest in plan.md, Abschnitt 9, auswählen.
+[metric.savings_hurdles_later_us_pre]
+unit = "anzahl"
+decimals = 0
+public = false
+
+[metric.savings_hurdles_later_us_post]
+unit = "anzahl"
+decimals = 0
+public = false
+
+[metric.min_starts_us]
+unit = "anzahl"
+decimals = 0
+public = false
+
+# Robustheitsläufe zu plan.md, Abschnitt 7. omit nennt die öffentlichen Kennzahlen, die der Lauf bewusst nicht
+# liefert. Private Kennzahlen dürfen dort nicht stehen; welche ein Lauf liefert, sagt der Plan.
+
+# Liefert die vier savings_years_<h>_2x, dazu privat die acht Werte des Härtetests.
+[run.cost_low]
+omit = [
+  "savings_years_all_2x", "savings_years_deposit_1x", "savings_years_inflation_1x", "savings_years_cash_1x",
+  "savings_starts_deposit_2x", "savings_starts_inflation_2x", "savings_starts_cash_2x", "savings_starts_unlevered_2x",
+  "savings_windows_deposit_2x", "savings_windows_inflation_2x", "savings_windows_cash_2x",
+  "savings_windows_unlevered_2x",
+  "savings_worst_deposit_5y", "savings_worst_deposit_15y", "savings_worst_deposit_25y",
+  "savings_worst_inflation_5y", "savings_worst_inflation_15y", "savings_worst_inflation_25y",
+  "savings_worst_cash_5y", "savings_worst_cash_15y", "savings_worst_cash_25y",
+  "savings_worst_unlevered_5y", "savings_worst_unlevered_15y", "savings_worst_unlevered_25y",
+  "lump_years_deposit_2x", "lump_years_inflation_2x", "lump_years_cash_2x", "lump_years_unlevered_2x",
+  "lump_years_deposit_1x", "lump_years_inflation_1x", "lump_years_cash_1x",
+  "hurdles_savings_later", "hurdles_savings_earlier", "min_starts_main",
+]
+
+[run.cost_high]
+omit = [
+  "savings_years_all_2x", "savings_years_deposit_1x", "savings_years_inflation_1x", "savings_years_cash_1x",
+  "savings_starts_deposit_2x", "savings_starts_inflation_2x", "savings_starts_cash_2x", "savings_starts_unlevered_2x",
+  "savings_windows_deposit_2x", "savings_windows_inflation_2x", "savings_windows_cash_2x",
+  "savings_windows_unlevered_2x",
+  "savings_worst_deposit_5y", "savings_worst_deposit_15y", "savings_worst_deposit_25y",
+  "savings_worst_inflation_5y", "savings_worst_inflation_15y", "savings_worst_inflation_25y",
+  "savings_worst_cash_5y", "savings_worst_cash_15y", "savings_worst_cash_25y",
+  "savings_worst_unlevered_5y", "savings_worst_unlevered_15y", "savings_worst_unlevered_25y",
+  "lump_years_deposit_2x", "lump_years_inflation_2x", "lump_years_cash_2x", "lump_years_unlevered_2x",
+  "lump_years_deposit_1x", "lump_years_inflation_1x", "lump_years_cash_1x",
+  "hurdles_savings_later", "hurdles_savings_earlier", "min_starts_main",
+]
+
+# Liefert savings_years_unlevered_2x und lump_years_unlevered_2x.
+[run.index_no_fee]
+omit = [
+  "savings_years_deposit_2x", "savings_years_inflation_2x", "savings_years_cash_2x",
+  "savings_years_all_2x", "savings_years_deposit_1x", "savings_years_inflation_1x", "savings_years_cash_1x",
+  "savings_starts_deposit_2x", "savings_starts_inflation_2x", "savings_starts_cash_2x", "savings_starts_unlevered_2x",
+  "savings_windows_deposit_2x", "savings_windows_inflation_2x", "savings_windows_cash_2x",
+  "savings_windows_unlevered_2x",
+  "savings_worst_deposit_5y", "savings_worst_deposit_15y", "savings_worst_deposit_25y",
+  "savings_worst_inflation_5y", "savings_worst_inflation_15y", "savings_worst_inflation_25y",
+  "savings_worst_cash_5y", "savings_worst_cash_15y", "savings_worst_cash_25y",
+  "savings_worst_unlevered_5y", "savings_worst_unlevered_15y", "savings_worst_unlevered_25y",
+  "lump_years_deposit_2x", "lump_years_inflation_2x", "lump_years_cash_2x",
+  "lump_years_deposit_1x", "lump_years_inflation_1x", "lump_years_cash_1x",
+  "hurdles_savings_later", "hurdles_savings_earlier", "min_starts_main",
+]
+
+# Liefert die vier savings_years_<h>_2x, dazu privat die acht Werte des Härtetests.
+[run.raw_values]
+omit = [
+  "savings_years_all_2x", "savings_years_deposit_1x", "savings_years_inflation_1x", "savings_years_cash_1x",
+  "savings_starts_deposit_2x", "savings_starts_inflation_2x", "savings_starts_cash_2x", "savings_starts_unlevered_2x",
+  "savings_windows_deposit_2x", "savings_windows_inflation_2x", "savings_windows_cash_2x",
+  "savings_windows_unlevered_2x",
+  "savings_worst_deposit_5y", "savings_worst_deposit_15y", "savings_worst_deposit_25y",
+  "savings_worst_inflation_5y", "savings_worst_inflation_15y", "savings_worst_inflation_25y",
+  "savings_worst_cash_5y", "savings_worst_cash_15y", "savings_worst_cash_25y",
+  "savings_worst_unlevered_5y", "savings_worst_unlevered_15y", "savings_worst_unlevered_25y",
+  "lump_years_deposit_2x", "lump_years_inflation_2x", "lump_years_cash_2x", "lump_years_unlevered_2x",
+  "lump_years_deposit_1x", "lump_years_inflation_1x", "lump_years_cash_1x",
+  "hurdles_savings_later", "hurdles_savings_earlier", "min_starts_main",
+]
+
+# Liefert die vier savings_years_<h>_2x, dazu privat die vier savings_years_<h>_2x_us_post.
+[run.fixed_starts]
+omit = [
+  "savings_years_all_2x", "savings_years_deposit_1x", "savings_years_inflation_1x", "savings_years_cash_1x",
+  "savings_starts_deposit_2x", "savings_starts_inflation_2x", "savings_starts_cash_2x", "savings_starts_unlevered_2x",
+  "savings_windows_deposit_2x", "savings_windows_inflation_2x", "savings_windows_cash_2x",
+  "savings_windows_unlevered_2x",
+  "savings_worst_deposit_5y", "savings_worst_deposit_15y", "savings_worst_deposit_25y",
+  "savings_worst_inflation_5y", "savings_worst_inflation_15y", "savings_worst_inflation_25y",
+  "savings_worst_cash_5y", "savings_worst_cash_15y", "savings_worst_cash_25y",
+  "savings_worst_unlevered_5y", "savings_worst_unlevered_15y", "savings_worst_unlevered_25y",
+  "lump_years_deposit_2x", "lump_years_inflation_2x", "lump_years_cash_2x", "lump_years_unlevered_2x",
+  "lump_years_deposit_1x", "lump_years_inflation_1x", "lump_years_cash_1x",
+  "hurdles_savings_later", "hurdles_savings_earlier", "min_starts_main",
+]
+
+# Liefert die vier savings_years_<h>_2x.
+[run.rate_indexed]
+omit = [
+  "savings_years_all_2x", "savings_years_deposit_1x", "savings_years_inflation_1x", "savings_years_cash_1x",
+  "savings_starts_deposit_2x", "savings_starts_inflation_2x", "savings_starts_cash_2x", "savings_starts_unlevered_2x",
+  "savings_windows_deposit_2x", "savings_windows_inflation_2x", "savings_windows_cash_2x",
+  "savings_windows_unlevered_2x",
+  "savings_worst_deposit_5y", "savings_worst_deposit_15y", "savings_worst_deposit_25y",
+  "savings_worst_inflation_5y", "savings_worst_inflation_15y", "savings_worst_inflation_25y",
+  "savings_worst_cash_5y", "savings_worst_cash_15y", "savings_worst_cash_25y",
+  "savings_worst_unlevered_5y", "savings_worst_unlevered_15y", "savings_worst_unlevered_25y",
+  "lump_years_deposit_2x", "lump_years_inflation_2x", "lump_years_cash_2x", "lump_years_unlevered_2x",
+  "lump_years_deposit_1x", "lump_years_inflation_1x", "lump_years_cash_1x",
+  "hurdles_savings_later", "hurdles_savings_earlier", "min_starts_main",
+]
+
+# Liefert die vier savings_years_<h>_2x und lump_years_<h>_2x ohne unlevered.
+[run.usd]
+omit = [
+  "savings_years_all_2x", "savings_years_deposit_1x", "savings_years_inflation_1x", "savings_years_cash_1x",
+  "savings_starts_deposit_2x", "savings_starts_inflation_2x", "savings_starts_cash_2x", "savings_starts_unlevered_2x",
+  "savings_windows_deposit_2x", "savings_windows_inflation_2x", "savings_windows_cash_2x",
+  "savings_windows_unlevered_2x",
+  "savings_worst_deposit_5y", "savings_worst_deposit_15y", "savings_worst_deposit_25y",
+  "savings_worst_inflation_5y", "savings_worst_inflation_15y", "savings_worst_inflation_25y",
+  "savings_worst_cash_5y", "savings_worst_cash_15y", "savings_worst_cash_25y",
+  "savings_worst_unlevered_5y", "savings_worst_unlevered_15y", "savings_worst_unlevered_25y",
+  "lump_years_unlevered_2x", "lump_years_deposit_1x", "lump_years_inflation_1x", "lump_years_cash_1x",
+  "hurdles_savings_later", "hurdles_savings_earlier", "min_starts_main",
+]
+
+# Liefert die vier savings_years_<h>_2x.
+[run.fx_frankfurt]
+omit = [
+  "savings_years_all_2x", "savings_years_deposit_1x", "savings_years_inflation_1x", "savings_years_cash_1x",
+  "savings_starts_deposit_2x", "savings_starts_inflation_2x", "savings_starts_cash_2x", "savings_starts_unlevered_2x",
+  "savings_windows_deposit_2x", "savings_windows_inflation_2x", "savings_windows_cash_2x",
+  "savings_windows_unlevered_2x",
+  "savings_worst_deposit_5y", "savings_worst_deposit_15y", "savings_worst_deposit_25y",
+  "savings_worst_inflation_5y", "savings_worst_inflation_15y", "savings_worst_inflation_25y",
+  "savings_worst_cash_5y", "savings_worst_cash_15y", "savings_worst_cash_25y",
+  "savings_worst_unlevered_5y", "savings_worst_unlevered_15y", "savings_worst_unlevered_25y",
+  "lump_years_deposit_2x", "lump_years_inflation_2x", "lump_years_cash_2x", "lump_years_unlevered_2x",
+  "lump_years_deposit_1x", "lump_years_inflation_1x", "lump_years_cash_1x",
+  "hurdles_savings_later", "hurdles_savings_earlier", "min_starts_main",
+]
+
+# Liefert nur savings_years_cash_2x.
+[run.cash_mro]
+omit = [
+  "savings_years_deposit_2x", "savings_years_inflation_2x", "savings_years_unlevered_2x",
+  "savings_years_all_2x", "savings_years_deposit_1x", "savings_years_inflation_1x", "savings_years_cash_1x",
+  "savings_starts_deposit_2x", "savings_starts_inflation_2x", "savings_starts_cash_2x", "savings_starts_unlevered_2x",
+  "savings_windows_deposit_2x", "savings_windows_inflation_2x", "savings_windows_cash_2x",
+  "savings_windows_unlevered_2x",
+  "savings_worst_deposit_5y", "savings_worst_deposit_15y", "savings_worst_deposit_25y",
+  "savings_worst_inflation_5y", "savings_worst_inflation_15y", "savings_worst_inflation_25y",
+  "savings_worst_cash_5y", "savings_worst_cash_15y", "savings_worst_cash_25y",
+  "savings_worst_unlevered_5y", "savings_worst_unlevered_15y", "savings_worst_unlevered_25y",
+  "lump_years_deposit_2x", "lump_years_inflation_2x", "lump_years_cash_2x", "lump_years_unlevered_2x",
+  "lump_years_deposit_1x", "lump_years_inflation_1x", "lump_years_cash_1x",
+  "hurdles_savings_later", "hurdles_savings_earlier", "min_starts_main",
+]
+
+# Liefert savings_years_inflation_2x und savings_years_cash_2x.
+[run.tax]
+omit = [
+  "savings_years_deposit_2x", "savings_years_unlevered_2x",
+  "savings_years_all_2x", "savings_years_deposit_1x", "savings_years_inflation_1x", "savings_years_cash_1x",
+  "savings_starts_deposit_2x", "savings_starts_inflation_2x", "savings_starts_cash_2x", "savings_starts_unlevered_2x",
+  "savings_windows_deposit_2x", "savings_windows_inflation_2x", "savings_windows_cash_2x",
+  "savings_windows_unlevered_2x",
+  "savings_worst_deposit_5y", "savings_worst_deposit_15y", "savings_worst_deposit_25y",
+  "savings_worst_inflation_5y", "savings_worst_inflation_15y", "savings_worst_inflation_25y",
+  "savings_worst_cash_5y", "savings_worst_cash_15y", "savings_worst_cash_25y",
+  "savings_worst_unlevered_5y", "savings_worst_unlevered_15y", "savings_worst_unlevered_25y",
+  "lump_years_deposit_2x", "lump_years_inflation_2x", "lump_years_cash_2x", "lump_years_unlevered_2x",
+  "lump_years_deposit_1x", "lump_years_inflation_1x", "lump_years_cash_1x",
+  "hurdles_savings_later", "hurdles_savings_earlier", "min_starts_main",
+]
+
+# Die fünf Läufe des Härtetests liefern nur private Kennzahlen; der Export enthält für sie keinen Wert.
+[run.us_closure_split]
+omit = [
+  "savings_years_deposit_2x", "savings_years_inflation_2x", "savings_years_cash_2x", "savings_years_unlevered_2x",
+  "savings_years_all_2x", "savings_years_deposit_1x", "savings_years_inflation_1x", "savings_years_cash_1x",
+  "savings_starts_deposit_2x", "savings_starts_inflation_2x", "savings_starts_cash_2x", "savings_starts_unlevered_2x",
+  "savings_windows_deposit_2x", "savings_windows_inflation_2x", "savings_windows_cash_2x",
+  "savings_windows_unlevered_2x",
+  "savings_worst_deposit_5y", "savings_worst_deposit_15y", "savings_worst_deposit_25y",
+  "savings_worst_inflation_5y", "savings_worst_inflation_15y", "savings_worst_inflation_25y",
+  "savings_worst_cash_5y", "savings_worst_cash_15y", "savings_worst_cash_25y",
+  "savings_worst_unlevered_5y", "savings_worst_unlevered_15y", "savings_worst_unlevered_25y",
+  "lump_years_deposit_2x", "lump_years_inflation_2x", "lump_years_cash_2x", "lump_years_unlevered_2x",
+  "lump_years_deposit_1x", "lump_years_inflation_1x", "lump_years_cash_1x",
+  "hurdles_savings_later", "hurdles_savings_earlier", "min_starts_main",
+]
+
+[run.us_call_money]
+omit = [
+  "savings_years_deposit_2x", "savings_years_inflation_2x", "savings_years_cash_2x", "savings_years_unlevered_2x",
+  "savings_years_all_2x", "savings_years_deposit_1x", "savings_years_inflation_1x", "savings_years_cash_1x",
+  "savings_starts_deposit_2x", "savings_starts_inflation_2x", "savings_starts_cash_2x", "savings_starts_unlevered_2x",
+  "savings_windows_deposit_2x", "savings_windows_inflation_2x", "savings_windows_cash_2x",
+  "savings_windows_unlevered_2x",
+  "savings_worst_deposit_5y", "savings_worst_deposit_15y", "savings_worst_deposit_25y",
+  "savings_worst_inflation_5y", "savings_worst_inflation_15y", "savings_worst_inflation_25y",
+  "savings_worst_cash_5y", "savings_worst_cash_15y", "savings_worst_cash_25y",
+  "savings_worst_unlevered_5y", "savings_worst_unlevered_15y", "savings_worst_unlevered_25y",
+  "lump_years_deposit_2x", "lump_years_inflation_2x", "lump_years_cash_2x", "lump_years_unlevered_2x",
+  "lump_years_deposit_1x", "lump_years_inflation_1x", "lump_years_cash_1x",
+  "hurdles_savings_later", "hurdles_savings_earlier", "min_starts_main",
+]
+
+[run.us_rate_bridge]
+omit = [
+  "savings_years_deposit_2x", "savings_years_inflation_2x", "savings_years_cash_2x", "savings_years_unlevered_2x",
+  "savings_years_all_2x", "savings_years_deposit_1x", "savings_years_inflation_1x", "savings_years_cash_1x",
+  "savings_starts_deposit_2x", "savings_starts_inflation_2x", "savings_starts_cash_2x", "savings_starts_unlevered_2x",
+  "savings_windows_deposit_2x", "savings_windows_inflation_2x", "savings_windows_cash_2x",
+  "savings_windows_unlevered_2x",
+  "savings_worst_deposit_5y", "savings_worst_deposit_15y", "savings_worst_deposit_25y",
+  "savings_worst_inflation_5y", "savings_worst_inflation_15y", "savings_worst_inflation_25y",
+  "savings_worst_cash_5y", "savings_worst_cash_15y", "savings_worst_cash_25y",
+  "savings_worst_unlevered_5y", "savings_worst_unlevered_15y", "savings_worst_unlevered_25y",
+  "lump_years_deposit_2x", "lump_years_inflation_2x", "lump_years_cash_2x", "lump_years_unlevered_2x",
+  "lump_years_deposit_1x", "lump_years_inflation_1x", "lump_years_cash_1x",
+  "hurdles_savings_later", "hurdles_savings_earlier", "min_starts_main",
+]
+
+[run.us_cp_1937]
+omit = [
+  "savings_years_deposit_2x", "savings_years_inflation_2x", "savings_years_cash_2x", "savings_years_unlevered_2x",
+  "savings_years_all_2x", "savings_years_deposit_1x", "savings_years_inflation_1x", "savings_years_cash_1x",
+  "savings_starts_deposit_2x", "savings_starts_inflation_2x", "savings_starts_cash_2x", "savings_starts_unlevered_2x",
+  "savings_windows_deposit_2x", "savings_windows_inflation_2x", "savings_windows_cash_2x",
+  "savings_windows_unlevered_2x",
+  "savings_worst_deposit_5y", "savings_worst_deposit_15y", "savings_worst_deposit_25y",
+  "savings_worst_inflation_5y", "savings_worst_inflation_15y", "savings_worst_inflation_25y",
+  "savings_worst_cash_5y", "savings_worst_cash_15y", "savings_worst_cash_25y",
+  "savings_worst_unlevered_5y", "savings_worst_unlevered_15y", "savings_worst_unlevered_25y",
+  "lump_years_deposit_2x", "lump_years_inflation_2x", "lump_years_cash_2x", "lump_years_unlevered_2x",
+  "lump_years_deposit_1x", "lump_years_inflation_1x", "lump_years_cash_1x",
+  "hurdles_savings_later", "hurdles_savings_earlier", "min_starts_main",
+]
+
+[run.us_cpi_alt]
+omit = [
+  "savings_years_deposit_2x", "savings_years_inflation_2x", "savings_years_cash_2x", "savings_years_unlevered_2x",
+  "savings_years_all_2x", "savings_years_deposit_1x", "savings_years_inflation_1x", "savings_years_cash_1x",
+  "savings_starts_deposit_2x", "savings_starts_inflation_2x", "savings_starts_cash_2x", "savings_starts_unlevered_2x",
+  "savings_windows_deposit_2x", "savings_windows_inflation_2x", "savings_windows_cash_2x",
+  "savings_windows_unlevered_2x",
+  "savings_worst_deposit_5y", "savings_worst_deposit_15y", "savings_worst_deposit_25y",
+  "savings_worst_inflation_5y", "savings_worst_inflation_15y", "savings_worst_inflation_25y",
+  "savings_worst_cash_5y", "savings_worst_cash_15y", "savings_worst_cash_25y",
+  "savings_worst_unlevered_5y", "savings_worst_unlevered_15y", "savings_worst_unlevered_25y",
+  "lump_years_deposit_2x", "lump_years_inflation_2x", "lump_years_cash_2x", "lump_years_unlevered_2x",
+  "lump_years_deposit_1x", "lump_years_inflation_1x", "lump_years_cash_1x",
+  "hurdles_savings_later", "hurdles_savings_earlier", "min_starts_main",
+]

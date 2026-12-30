@@ -1,0 +1,12 @@
+{
+  "exploratory": false,
+  "history": [],
+  "inputs_sha256": {
+    "calc_brief.md": "6f9634e128d6c7ba04fdb7efcfd94dcaf53fd55a17cd1c59285e08aaf17f4798",
+    "comparison_map.md": "4b417ae12de52d135500f8b9811bdad1d5520a78b96f9ea76d002f96ef52fa07",
+    "known_results.toml": "d7a8526f497cbd1d7388365365cd976331d9bbe1fd574bd7125d4286a3f5c868"
+  },
+  "matrix_sha256": "94ec5a4bc3a805d4196f84472d703d70860baa7ee120461dfd8ce24e5bba7773",
+  "metrics_sha256": "024cfa7b1715ea44dd8b1703e48dd00e19f148ed99a5eb6662d907d952e20987",
+  "plan_sha256": "ac515b36ad0bba4bf8eeeee93c5fad72ddf4e69a9b30775cf0b8d1d2e41911e9"
+}

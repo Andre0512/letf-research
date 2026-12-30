@@ -1,0 +1,33 @@
+{
+  "description": "Einbruch am Anfang: am 1. +0,5 %, am 2001-02-15 -25 %. Er trifft nur die erste Rate des Fensters ab Januar 2001.",
+  "formulas": {
+    "main_lump_2x_deposit_05.worst_ratio": "0.5*1.01**60",
+    "main_savings_2x_deposit_01.q_200101": "(101*(1.01**12 - 1) - 0.5*1.01**12)/12",
+    "main_savings_2x_deposit_01.q_200102": "101*(1.01**12 - 1)/12",
+    "main_savings_2x_unlevered_01.q_200101": "(101*(1.01**12 - 1) - 0.5*1.01**12)/(201*(1.005**12 - 1) - 0.25*1.005**12)",
+    "savings_worst_deposit_5y": "(101*(1.01**60 - 1) - 0.5*1.01**60)/60",
+    "savings_worst_unlevered_5y": "(101*(1.01**60 - 1) - 0.5*1.01**60)/(201*(1.005**60 - 1) - 0.25*1.005**60)"
+  },
+  "metrics": {
+    "hurdles_savings_earlier": 4,
+    "hurdles_savings_later": 0,
+    "lump_years_cash_1x": 5,
+    "lump_years_cash_2x": 6,
+    "lump_years_deposit_1x": 5,
+    "lump_years_deposit_2x": 6,
+    "lump_years_inflation_1x": 5,
+    "lump_years_inflation_2x": 6,
+    "lump_years_unlevered_2x": 7,
+    "main_savings_2x_deposit_01.misses": 0,
+    "main_savings_2x_deposit_01.worst_start": 200101,
+    "savings_years_all_2x": 1,
+    "savings_years_cash_1x": 1,
+    "savings_years_cash_2x": 1,
+    "savings_years_deposit_1x": 1,
+    "savings_years_deposit_2x": 1,
+    "savings_years_inflation_1x": 1,
+    "savings_years_inflation_2x": 1,
+    "savings_years_unlevered_2x": 1
+  },
+  "tolerance_abs": 1e-9
+}

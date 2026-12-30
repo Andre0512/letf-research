@@ -1,0 +1,33 @@
+{
+  "description": "Sparplan mit konstantem Zuwachs: am 1. des Monats +1 %, Preise steigen je Monat um 1 %. Erkennt eine falsche Zahl der Raten.",
+  "formulas": {
+    "main_lump_2x_deposit_01.q_200101": "1.02**12",
+    "main_savings_1x_deposit_01.q_200101": "101*(1.01**12 - 1)/12",
+    "main_savings_2x_deposit_01.q_200101": "51*(1.02**12 - 1)/12",
+    "main_savings_2x_inflation_01.q_200101": "51*(1.02**12 - 1)/(101*(1.01**12 - 1))",
+    "savings_worst_cash_25y": "51*(1.02**300 - 1)/300",
+    "savings_worst_deposit_15y": "51*(1.02**180 - 1)/180",
+    "savings_worst_deposit_25y": "51*(1.02**300 - 1)/300",
+    "savings_worst_deposit_5y": "51*(1.02**60 - 1)/60",
+    "savings_worst_inflation_25y": "51*(1.02**300 - 1)/(101*(1.01**300 - 1))",
+    "savings_worst_unlevered_25y": "51*(1.02**300 - 1)/(101*(1.01**300 - 1))",
+    "savings_worst_unlevered_5y": "51*(1.02**60 - 1)/(101*(1.01**60 - 1))"
+  },
+  "metrics": {
+    "hurdles_savings_earlier": 0,
+    "hurdles_savings_later": 0,
+    "main_savings_1x_inflation_01.q_200101": 1.0,
+    "main_savings_2x_deposit_01.misses": 0,
+    "main_savings_2x_deposit_01.starts": 348,
+    "main_savings_2x_deposit_01.worst_start": 200101,
+    "savings_years_all_2x": 1,
+    "savings_years_cash_1x": 1,
+    "savings_years_cash_2x": 1,
+    "savings_years_deposit_1x": 1,
+    "savings_years_deposit_2x": 1,
+    "savings_years_inflation_1x": 1,
+    "savings_years_inflation_2x": 1,
+    "savings_years_unlevered_2x": 1
+  },
+  "tolerance_abs": 1e-9
+}

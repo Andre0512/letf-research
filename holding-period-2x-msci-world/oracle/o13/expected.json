@@ -1,0 +1,33 @@
+{
+  "description": "Geteilte Schließung vom 2010-08-15 zum 2010-11-15: Teile mit 17, 30, 31 und 14 Tagen, Zins je Monat.",
+  "formulas": {
+    "main_lump_1x_cash_01.q_200912": "1/(1.003 * 1.0062 * 1.0014 * 1.0001**16)",
+    "main_lump_2x_cash_01.q_200912": "0.9894 * 0.9999**16/(1.003 * 1.0062 * 1.0014 * 1.0001**16)",
+    "main_lump_2x_cash_25.worst_ratio": "0.9894 * 0.9999**16/(1.003 * 1.0062 * 1.0014 * 1.0001**16)",
+    "main_lump_2x_deposit_01.q_200911": "0.9894 * 0.9999**15",
+    "main_lump_2x_deposit_01.q_200912": "0.9894 * 0.9999**16",
+    "main_lump_2x_deposit_01.q_201008": "0.9894 * 0.9999**16",
+    "main_lump_2x_deposit_01.worst_ratio": "0.9894 * 0.9999**16",
+    "main_lump_2x_deposit_25.worst_ratio": "0.9894 * 0.9999**16",
+    "main_lump_2x_unlevered_25.worst_ratio": "0.9894 * 0.9999**16"
+  },
+  "metrics": {
+    "lump_years_cash_1x": 26,
+    "lump_years_cash_2x": 26,
+    "lump_years_deposit_1x": 1,
+    "lump_years_deposit_2x": 26,
+    "lump_years_inflation_1x": 1,
+    "lump_years_inflation_2x": 26,
+    "lump_years_unlevered_2x": 26,
+    "main_lump_1x_deposit_01.q_200912": 1.0,
+    "main_lump_2x_deposit_01.misses": 11,
+    "main_lump_2x_deposit_01.q_200908": 1.0,
+    "main_lump_2x_deposit_01.q_201011": 0.9999,
+    "main_lump_2x_deposit_01.q_201012": 1.0,
+    "main_lump_2x_deposit_01.starts": 344,
+    "main_lump_2x_deposit_01.worst_start": 200912,
+    "main_lump_2x_deposit_25.misses": 60,
+    "min_starts_main": 60
+  },
+  "tolerance_abs": 1e-9
+}
